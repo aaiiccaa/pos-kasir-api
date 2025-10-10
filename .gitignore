@@ -10,7 +10,7 @@ coverage
 
 # Benchmarking
 benchmarks/graphs
-dist/
+# dist/
 uploads/
 
 # ignore additional files using core.excludesFile
